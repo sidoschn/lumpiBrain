@@ -42,6 +42,7 @@ servo7 = servo.Servo(pca.channels[7])
 # We sleep in the loops to give the servo time to move into position.
 for i in range(180):
     servo7.angle = i
+    print(servo7.angle)
     time.sleep(0.03)
 for i in range(180):
     servo7.angle = 180 - i
